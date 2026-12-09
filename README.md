@@ -1,4 +1,4 @@
-# Bus Ticket Reservation Management System (Project 14)
+# Bus Ticket Reservation Management System
 
 ## 1. Project Overview
 A modular Object-Oriented Python application built for a bus operator to manage fleets, routes, passenger registrations, trip searches, interactive seat bookings, ticket cancellations, and occupancy/revenue reports. It provides both a **menu-driven Terminal CLI (`main.py`)** and a **zero-dependency Web Frontend (`app.py` + `index.html`)** synchronized in real time via persistent JSON storage.
