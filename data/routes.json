@@ -1,0 +1,16 @@
+[
+    {
+        "route_id": "R101",
+        "source": "Visakhapatnam",
+        "destination": "Hyderabad",
+        "departure_time": "21:00",
+        "fare": 1250.0
+    },
+    {
+        "route_id": "R102",
+        "source": "Visakhapatnam",
+        "destination": "Vijayawada",
+        "departure_time": "07:30",
+        "fare": 650.0
+    }
+]

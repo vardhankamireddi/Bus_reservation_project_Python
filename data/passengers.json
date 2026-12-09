@@ -1,0 +1,12 @@
+[
+    {
+        "passenger_id": "P101",
+        "name": "Ravi Kumar",
+        "phone": "9876543210"
+    },
+    {
+        "passenger_id": "P102",
+        "name": "Ananya Sharma",
+        "phone": "9123456780"
+    }
+]
